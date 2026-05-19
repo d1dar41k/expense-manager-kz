@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="today">Today</string>
-    <string name="this_week">This Week</string>
-    <string name="this_month">This Month</string>
-    <string name="this_year">This Year</string>
-    <string name="all_time">All time</string>
-    <string name="custom">Custom</string>
+    <string name="today">Бүгін</string>
+    <string name="this_week">Осы апта</string>
+    <string name="this_month">Осы ай</string>
+    <string name="this_year">Осы жыл</string>
+    <string name="all_time">Барлық уақыт</string>
+    <string name="custom">Қолданушы</string>
 
-    <string name="amount">Amount</string>
-    <string name="category">Category</string>
-    <string name="date">Date</string>
-    <string name="notes">Notes</string>
-    <string name="average">Average</string>
-    <string name="day">Day</string>
-    <string name="week">Week</string>
-    <string name="time">Time</string>
-    <string name="month">Month</string>
-    <string name="from_account">From Account</string>
-    <string name="to_account">To Account</string>
-    <string name="transaction_type">Transaction Type</string>
+    <string name="amount">Сома</string>
+    <string name="category">Санат</string>
+    <string name="date">Күні</string>
+    <string name="notes">Ескертпелер</string>
+    <string name="average">Орташа</string>
+    <string name="day">Күн</string>
+    <string name="week">Апта</string>
+    <string name="time">Уақыт</string>
+    <string name="month">Ай</string>
+    <string name="from_account">Жөнелтуші шот</string>
+    <string name="to_account">Алушы шот</string>
+    <string name="transaction_type">Транзакция түрі</string>
 
-    <string name="light">Light</string>
-    <string name="dark">Dark</string>
-    <string name="set_by_battery_saver">Set by battery saver</string>
-    <string name="system_default">System default</string>
+    <string name="light">Ашық</string>
+    <string name="dark">Қараңғы</string>
+    <string name="set_by_battery_saver">Батарея үнемдегіш орнатқан</string>
+    <string name="system_default">Жүйелік әдепкі</string>
 </resources>

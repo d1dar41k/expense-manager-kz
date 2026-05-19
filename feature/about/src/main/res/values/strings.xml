@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="developed_by">Developed by Naveen Kumar Kuppan</string>
-    <string name="system_default">System Default</string>
-    <string name="app_version">Version: %s</string>
-    <string name="about_us">About Us</string>
-    <string name="privacy_policy">Privacy Policy</string>
-    <string name="terms_and_conditions">Terms and conditions</string>
-    <string name="licenses">Open source licenses</string>
+    <string name="developed_by">Дидарали Мұқанұлы әзірлеген</string>
+    <string name="system_default">Жүйелік әдепкі</string>
+    <string name="app_version">Нұсқа: %s</string>
+    <string name="about_us">Біз туралы</string>
+    <string name="privacy_policy">Құпиялылық саясаты</string>
+    <string name="terms_and_conditions">Қолдану шарттары</string>
+    <string name="licenses">Ашық бастапқы лицензиялар</string>
 </resources>

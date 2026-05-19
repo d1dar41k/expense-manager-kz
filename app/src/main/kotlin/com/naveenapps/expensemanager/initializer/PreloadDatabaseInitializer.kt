@@ -22,7 +22,7 @@ import java.util.Date
 val BASE_CATEGORY_LIST = listOf(
     Category(
         id = "1",
-        name = "Clothing",
+        name = "Киім",
         type = CategoryType.EXPENSE,
         storedIcon = StoredIcon(
             name = "apparel",
@@ -33,7 +33,7 @@ val BASE_CATEGORY_LIST = listOf(
     ),
     Category(
         id = "2",
-        name = "Entertainment",
+        name = "Көңіл көтеру",
         type = CategoryType.EXPENSE,
         storedIcon = StoredIcon(
             name = "sports_esports",
@@ -44,7 +44,7 @@ val BASE_CATEGORY_LIST = listOf(
     ),
     Category(
         id = "3",
-        name = "Food",
+        name = "Тамақ",
         type = CategoryType.EXPENSE,
         storedIcon = StoredIcon(
             name = "restaurant",
@@ -55,7 +55,7 @@ val BASE_CATEGORY_LIST = listOf(
     ),
     Category(
         id = "4",
-        name = "Health",
+        name = "Денсаулық",
         type = CategoryType.EXPENSE,
         storedIcon = StoredIcon(
             name = "home_health",
@@ -66,7 +66,7 @@ val BASE_CATEGORY_LIST = listOf(
     ),
     Category(
         id = "5",
-        name = "Leisure",
+        name = "Демалыс",
         type = CategoryType.EXPENSE,
         storedIcon = StoredIcon(
             name = "flights_and_hotels",
@@ -77,7 +77,7 @@ val BASE_CATEGORY_LIST = listOf(
     ),
     Category(
         id = "6",
-        name = "Shopping",
+        name = "Сатып алу",
         type = CategoryType.EXPENSE,
         storedIcon = StoredIcon(
             name = "shopping_cart",
@@ -88,7 +88,7 @@ val BASE_CATEGORY_LIST = listOf(
     ),
     Category(
         id = "7",
-        name = "Transportation",
+        name = "Көлік",
         type = CategoryType.EXPENSE,
         storedIcon = StoredIcon(
             name = "travel",
@@ -99,7 +99,7 @@ val BASE_CATEGORY_LIST = listOf(
     ),
     Category(
         id = "8",
-        name = "Utilities",
+        name = "Коммуналдық",
         type = CategoryType.EXPENSE,
         storedIcon = StoredIcon(
             name = "other_admission",
@@ -110,7 +110,7 @@ val BASE_CATEGORY_LIST = listOf(
     ),
     Category(
         id = "9",
-        name = "Salary",
+        name = "Жалақы",
         type = CategoryType.INCOME,
         storedIcon = StoredIcon(
             name = "savings",
@@ -121,7 +121,7 @@ val BASE_CATEGORY_LIST = listOf(
     ),
     Category(
         id = "10",
-        name = "Gift",
+        name = "Сыйлық",
         type = CategoryType.INCOME,
         storedIcon = StoredIcon(
             name = "featured_seasonal_and_gifts",
@@ -132,7 +132,7 @@ val BASE_CATEGORY_LIST = listOf(
     ),
     Category(
         id = "11",
-        name = "Coupons",
+        name = "Купондар",
         type = CategoryType.INCOME,
         storedIcon = StoredIcon(
             name = "redeem",
@@ -146,7 +146,7 @@ val BASE_CATEGORY_LIST = listOf(
 val BASE_ACCOUNT_LIST = listOf(
     Account(
         "1",
-        "Cash",
+        "Қолма-қол",
         AccountType.REGULAR,
         storedIcon = StoredIcon(
             name = "savings",
@@ -157,7 +157,7 @@ val BASE_ACCOUNT_LIST = listOf(
     ),
     Account(
         "2",
-        "Card-xxx",
+        "Карта-xxx",
         AccountType.CREDIT,
         storedIcon = StoredIcon(
             name = "credit_card",
@@ -168,7 +168,7 @@ val BASE_ACCOUNT_LIST = listOf(
     ),
     Account(
         "3",
-        "Bank Account",
+        "Банктік шот",
         AccountType.REGULAR,
         storedIcon = StoredIcon(
             name = "account_balance",

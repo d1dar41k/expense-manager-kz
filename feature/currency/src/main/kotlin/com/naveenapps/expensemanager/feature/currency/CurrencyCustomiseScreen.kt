@@ -111,8 +111,8 @@ private fun CurrencyCustomiseScreenContent(
         ) {
             // Currency Selection Section
             CurrencySection(
-                title = "Selected Currency",
-                subtitle = "Choose your preferred currency"
+                title = "Таңдалған валюта",
+                subtitle = "Қалаған валютаңызды таңдаңыз"
             ) {
                 AppCardView(modifier = Modifier.fillMaxWidth()) {
                     SettingRow(
@@ -129,7 +129,7 @@ private fun CurrencyCustomiseScreenContent(
             // Currency Position Section
             CurrencySection(
                 title = stringResource(id = R.string.currency_position),
-                subtitle = "Where the symbol appears"
+                subtitle = "Таңба қай жерде көрінеді"
             ) {
                 CurrencyPositionSelector(
                     currency = state.currency.symbol,
@@ -143,7 +143,7 @@ private fun CurrencyCustomiseScreenContent(
             // Currency Format Section
             CurrencySection(
                 title = stringResource(id = R.string.currency_format),
-                subtitle = "Number formatting style"
+                subtitle = "Сан пішімінің стилі"
             ) {
                 CurrencyFormatSelector(
                     textFormat = state.numberFormatType,

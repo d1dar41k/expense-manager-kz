@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="ok">OK</string>
-    <string name="cancel">Cancel</string>
-    <string name="choose_web_browser">Choose browser</string>
-    <string name="select">Select</string>
+    <string name="cancel">Болдырмау</string>
+    <string name="choose_web_browser">Браузерді таңдау</string>
+    <string name="select">Таңдау</string>
     <string name="page_name" translatable="false">Page Name</string>
-    <string name="choose_icon">Choose Icon</string>
-    <string name="choose_color">Choose Color</string>
-    <string name="view_all">View All</string>
-    <string name="income">Income</string>
-    <string name="expense">Expense</string>
-    <string name="balance">Balance</string>
-    <string name="transaction_summary">Summary</string>
-    <string name="total">Total</string>
+    <string name="choose_icon">Белгішені таңдау</string>
+    <string name="choose_color">Түсті таңдау</string>
+    <string name="view_all">Барлығын көру</string>
+    <string name="income">Кіріс</string>
+    <string name="expense">Шығын</string>
+    <string name="balance">Баланс</string>
+    <string name="transaction_summary">Қорытынды</string>
+    <string name="total">Жиыны</string>
 
-    <string name="delete">Delete</string>
-    <string name="delete_item_message">Are you sure want to delete this item? Deleted item cannot retrieved.</string>
-    <string name="yes_delete">Yes, Delete</string>
-    <string name="no_keep">No, Keep</string>
+    <string name="delete">Жою</string>
+    <string name="delete_item_message">Бұл элементті жойғыңыз келе ме? Жойылған элементті қалпына келтіру мүмкін емес.</string>
+    <string name="yes_delete">Иә, жою</string>
+    <string name="no_keep">Жоқ, қалдыру</string>
 
-    <string name="color">Color</string>
-    <string name="icon">Icon</string>
-    <string name="change">Change</string>
-    <string name="add_new">Add New</string>
-    <string name="no_account_available">No accounts available\\nTap + button to create your first account</string>
+    <string name="color">Түс</string>
+    <string name="icon">Белгіше</string>
+    <string name="change">Өзгерту</string>
+    <string name="add_new">Жаңасын қосу</string>
+    <string name="no_account_available">Шоттар жоқ\\nАлғашқы шотыңызды құру үшін + батырмасын басыңыз</string>
 </resources>

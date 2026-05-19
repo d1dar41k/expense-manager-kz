@@ -50,15 +50,12 @@ class FirebaseSettingsRepositoryImpl(
     }
 
     companion object {
-        private const val DEFAULT_PRIVACY_URL: String =
-            "https://expensemanager.naveenapps.com/privacy-policy"
-        private const val DEFAULT_TERMS_URL: String =
-            "https://expensemanager.naveenapps.com/terms"
-        private const val DEFAULT_ABOUT_US_URL: String = "https://expensemanager.naveenapps.com"
-        private const val DEFAULT_GITHUB_URL: String = "https://www.github.com/nkuppan"
-        private const val DEFAULT_INSTAGRAM_URL: String =
-            "https://www.instagram.com/naveenkumar_kup"
-        private const val DEFAULT_TWITTER_URL: String = "https://www.twitter.com/naveenkumarn27"
-        private const val DEFAULT_FEEDBACK_EMAIL: String = "naveenkumar@naveenapps.com"
+        private const val DEFAULT_PRIVACY_URL: String = ""
+        private const val DEFAULT_TERMS_URL: String = ""
+        private const val DEFAULT_ABOUT_US_URL: String = ""
+        private const val DEFAULT_GITHUB_URL: String = ""
+        private const val DEFAULT_INSTAGRAM_URL: String = ""
+        private const val DEFAULT_TWITTER_URL: String = ""
+        private const val DEFAULT_FEEDBACK_EMAIL: String = ""
     }
 }

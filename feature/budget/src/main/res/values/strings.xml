@@ -1,31 +1,31 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="budgets">Budgets</string>
-    <string name="no_budget_available">No budgets available\nTap + button to create new budget</string>
-    <string name="no_budget_available_short">No budgets available</string>
-    <string name="budget_name">Budget Name</string>
-    <string name="budget_delete_error_message">Budget update failed</string>
-    <string name="budget_name_error">Name shouldn\'t be empty</string>
-    <string name="budget_create_error">Unable to create/update the budget</string>
-    <string name="budget_create_success">Budget created/updated successfully</string>
-    <string name="budget_amount">Budget Amount</string>
-    <string name="budget_amount_error">Budget amount shouldn\'t be empty or zero</string>
+    <string name="budgets">Бюджеттер</string>
+    <string name="no_budget_available">Бюджеттер жоқ\nЖаңа бюджет құру үшін + батырмасын басыңыз</string>
+    <string name="no_budget_available_short">Бюджеттер жоқ</string>
+    <string name="budget_name">Бюджет атауы</string>
+    <string name="budget_delete_error_message">Бюджетті жаңарту сәтсіз аяқталды</string>
+    <string name="budget_name_error">Атау бос болмауы керек</string>
+    <string name="budget_create_error">Бюджетті құру/жаңарту мүмкін емес</string>
+    <string name="budget_create_success">Бюджет сәтті құрылды/жаңартылды</string>
+    <string name="budget_amount">Бюджет сомасы</string>
+    <string name="budget_amount_error">Бюджет сомасы бос немесе нөл болмауы керек</string>
 
-    <string name="select_date">Select Date</string>
-    <string name="select_account">Select Account</string>
-    <string name="clear_all">Clear All</string>
-    <string name="select">Select</string>
-    <string name="select_category">Select Category</string>
+    <string name="select_date">Күнді таңдау</string>
+    <string name="select_account">Шотты таңдау</string>
+    <string name="clear_all">Барлығын тазарту</string>
+    <string name="select">Таңдау</string>
+    <string name="select_category">Санатты таңдау</string>
 
-    <string name="all">All</string>
+    <string name="all">Барлығы</string>
 
-    <string name="edit_budget">Edit Budget</string>
-    <string name="create_budget">Create Budget</string>
-    <string name="period">Period</string>
-    <string name="budget_scope">Budget Scope</string>
-    <string name="details">Details</string>
-    <string name="appearance">Appearance</string>
-    <string name="select_month">Select Month</string>
-    <string name="budget_for">Budget for</string>
-    <string name="what_is_your_budget_limit">What is your total budget limit</string>
+    <string name="edit_budget">Бюджетті өңдеу</string>
+    <string name="create_budget">Бюджет құру</string>
+    <string name="period">Кезең</string>
+    <string name="budget_scope">Бюджет ауқымы</string>
+    <string name="details">Мәліметтер</string>
+    <string name="appearance">Сыртқы түрі</string>
+    <string name="select_month">Айды таңдау</string>
+    <string name="budget_for">Бюджет:</string>
+    <string name="what_is_your_budget_limit">Жалпы бюджет лимитіңіз қандай</string>
 </resources>

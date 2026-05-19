@@ -108,7 +108,7 @@ fun TransactionItem(
                 if (onEdit != null) {
                     SwipeAction(
                         icon = Icons.Outlined.Edit,
-                        label = "Edit",
+                        label = "Өңдеу",
                         color = MaterialTheme.colorScheme.primary,
                         onClick = {
                             rawOffset = 0f
@@ -119,7 +119,7 @@ fun TransactionItem(
                 if (onDelete != null) {
                     SwipeAction(
                         icon = Icons.Outlined.Delete,
-                        label = "Delete",
+                        label = "Жою",
                         color = colorResource(
                             id = com.naveenapps.expensemanager.core.common.R.color.red_500,
                         ),

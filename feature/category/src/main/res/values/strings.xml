@@ -1,49 +1,49 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="categories">Categories</string>
-    <string name="income">Income</string>
-    <string name="expense">Expense</string>
-    <string name="no_category_available">No category available\nTap + button to create your categories</string>
-    <string name="no_transactions_available">No transactions available for the selected period.\nTap + button to note your transactions</string>
-    <string name="category_selection_message">Should select at least one category to proceed</string>
-    <string name="select_account">Select Account</string>
-    <string name="clear_all">Clear All</string>
-    <string name="select">Select</string>
-    <string name="select_category">Select Category</string>
+    <string name="categories">Санаттар</string>
+    <string name="income">Кіріс</string>
+    <string name="expense">Шығын</string>
+    <string name="no_category_available">Санаттар жоқ\nСанаттарыңызды құру үшін + батырмасын басыңыз</string>
+    <string name="no_transactions_available">Таңдалған кезеңде транзакциялар жоқ.\nТранзакцияларды жазу үшін + батырмасын басыңыз</string>
+    <string name="category_selection_message">Жалғастыру үшін кемінде бір санатты таңдау керек</string>
+    <string name="select_account">Шотты таңдау</string>
+    <string name="clear_all">Барлығын тазарту</string>
+    <string name="select">Таңдау</string>
+    <string name="select_category">Санатты таңдау</string>
 
-    <string name="delete_item_message">Do you really want to delete this item?</string>
-    <string name="cancel">Cancel</string>
-    <string name="category">Category</string>
-    <string name="category_name">Category Name</string>
+    <string name="delete_item_message">Бұл элементті шынымен жойғыңыз келе ме?</string>
+    <string name="cancel">Болдырмау</string>
+    <string name="category">Санат</string>
+    <string name="category_name">Санат атауы</string>
 
-    <string name="category_create_error">Unknown error occurred while inserting category</string>
-    <string name="category_name_error">Name shouldn\'t be null</string>
-    <string name="category_create_success">Category created/modified successfully</string>
-    <string name="category_delete_error_message">Unable to delete this category</string>
-    <string name="edit">Edit</string>
-    <string name="add_new">Add New</string>
+    <string name="category_create_error">Санатты қосу кезінде белгісіз қате орын алды</string>
+    <string name="category_name_error">Атау бос болмауы керек</string>
+    <string name="category_create_success">Санат сәтті құрылды/өңделді</string>
+    <string name="category_delete_error_message">Бұл санатты жою мүмкін емес</string>
+    <string name="edit">Өңдеу</string>
+    <string name="add_new">Жаңасын қосу</string>
 
-    <string name="edit_category">Edit Category</string>
-    <string name="create_category">Create Category</string>
-    <string name="save">Save</string>
-    <string name="delete">Delete</string>
-    <string name="preview">Preview</string>
-    <string name="details">Details</string>
-    <string name="appearance">Appearance</string>
-    <string name="category_type">Category Type</string>
-    <string name="category_name_placeholder">Category Name</string>
+    <string name="edit_category">Санатты өңдеу</string>
+    <string name="create_category">Санат құру</string>
+    <string name="save">Сақтау</string>
+    <string name="delete">Жою</string>
+    <string name="preview">Алдын ала қарау</string>
+    <string name="details">Мәліметтер</string>
+    <string name="appearance">Сыртқы түрі</string>
+    <string name="category_type">Санат түрі</string>
+    <string name="category_name_placeholder">Санат атауы</string>
 
-    <string name="add_category">Add Category</string>
-    <string name="add_transaction">Add Transaction</string>
-    <string name="tap_chart_to_switch_to">"Tap chart to switch to "</string>
+    <string name="add_category">Санат қосу</string>
+    <string name="add_transaction">Транзакция қосу</string>
+    <string name="tap_chart_to_switch_to">"Ауысу үшін графикке басыңыз: "</string>
 
     <plurals name="category_count">
-        <item quantity="one">%d category</item>
-        <item quantity="other">%d categories</item>
+        <item quantity="one">%d санат</item>
+        <item quantity="other">%d санат</item>
     </plurals>
 
     <plurals name="items_selected">
-        <item quantity="one">%d selected</item>
-        <item quantity="other">%d selected</item>
+        <item quantity="one">%d таңдалды</item>
+        <item quantity="other">%d таңдалды</item>
     </plurals>
 </resources>

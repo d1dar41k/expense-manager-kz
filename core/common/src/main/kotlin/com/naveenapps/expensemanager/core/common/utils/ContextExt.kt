@@ -187,12 +187,15 @@ fun Context.openRateUs() {
 }
 
 fun Context.openWebPage(webpage: String) {
+    if (webpage.isBlank()) return
     try {
         val intent = Intent(Intent.ACTION_VIEW, webpage.toUri())
         Intent.createChooser(intent, this.getString(R.string.choose_web_browser))
         this.startActivity(intent)
     } catch (e: ActivityNotFoundException) {
         // Define what your app should do if no activity can handle the intent.
+    } catch (e: Exception) {
+        // No-op if the URL cannot be opened.
     }
 }
 

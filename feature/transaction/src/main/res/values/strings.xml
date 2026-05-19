@@ -18,44 +18,44 @@
     <string name="zero">0</string>
     <string name="plus">+</string>
 
-    <string name="unable_to_add_transaction">Unable to add transaction</string>
-    <string name="unable_to_find_transaction">Unable to find transaction</string>
-    <string name="transaction_delete_error_message">Unable to delete this transaction</string>
+    <string name="unable_to_add_transaction">Транзакция қосу мүмкін емес</string>
+    <string name="unable_to_find_transaction">Транзакцияны табу мүмкін емес</string>
+    <string name="transaction_delete_error_message">Бұл транзакцияны жою мүмкін емес</string>
 
-    <string name="no_transactions_available">No transactions available for the selected period.\nTap + button to note your transactions</string>
-    <string name="date">Date</string>
-    <string name="notes">Notes</string>
-    <string name="expense">Expense</string>
-    <string name="income">Income</string>
-    <string name="transfer">Transfer</string>
+    <string name="no_transactions_available">Таңдалған кезеңде транзакциялар жоқ.\nТранзакцияларды жазу үшін + батырмасын басыңыз</string>
+    <string name="date">Күні</string>
+    <string name="notes">Ескертпелер</string>
+    <string name="expense">Шығын</string>
+    <string name="income">Кіріс</string>
+    <string name="transfer">Аударым</string>
 
-    <string name="select_different_account">Select different account. From and To account shouldn\'t be the same.</string>
-    <string name="amount_error_message">Please enter a valid amount</string>
-    <string name="amount_should_greater_than_zero">Amount should be greater than zero</string>
-    <string name="transaction_create_success">Transaction created/updated successfully</string>
-    <string name="optional_details">Optional details</string>
-    <string name="select_account">Select Account</string>
-    <string name="select_category">Select Category</string>
-    <string name="select_date">Select Date</string>
-    <string name="select_time">Select Time</string>
+    <string name="select_different_account">Басқа шотты таңдаңыз. Жөнелтуші және алушы шоттар бірдей болмауы керек.</string>
+    <string name="amount_error_message">Жарамды соманы енгізіңіз</string>
+    <string name="amount_should_greater_than_zero">Сома нөлден үлкен болуы керек</string>
+    <string name="transaction_create_success">Транзакция сәтті құрылды/жаңартылды</string>
+    <string name="optional_details">Қосымша мәліметтер</string>
+    <string name="select_account">Шотты таңдау</string>
+    <string name="select_category">Санатты таңдау</string>
+    <string name="select_date">Күнді таңдау</string>
+    <string name="select_time">Уақытты таңдау</string>
 
-    <string name="transaction">Transaction</string>
-    <string name="clear">Clear</string>
-    <string name="cancel">Cancel</string>
+    <string name="transaction">Транзакция</string>
+    <string name="clear">Тазарту</string>
+    <string name="cancel">Болдырмау</string>
     <string name="ok">OK</string>
-    <string name="amount">Amount</string>
-    <string name="from_account">From Account</string>
-    <string name="to_account">To Account</string>
+    <string name="amount">Сома</string>
+    <string name="from_account">Жөнелтуші шот</string>
+    <string name="to_account">Алушы шот</string>
 
-    <string name="edit_transaction">Edit Transaction</string>
-    <string name="create_transaction">New Transaction</string>
-    <string name="date_and_time">Date &amp; Time</string>
-    <string name="delete">Delete</string>
-    <string name="save">Save</string>
-    <string name="transaction_type">Transaction Type</string>
-    <string name="details">Details</string>
+    <string name="edit_transaction">Транзакцияны өңдеу</string>
+    <string name="create_transaction">Жаңа транзакция</string>
+    <string name="date_and_time">Күні және уақыты</string>
+    <string name="delete">Жою</string>
+    <string name="save">Сақтау</string>
+    <string name="transaction_type">Транзакция түрі</string>
+    <string name="details">Мәліметтер</string>
 
-    <string name="done">Done</string>
-    <string name="backspace">Backspace</string>
-    <string name="add_transaction">Add Transaction</string>
+    <string name="done">Дайын</string>
+    <string name="backspace">Кері қайтару</string>
+    <string name="add_transaction">Транзакция қосу</string>
 </resources>

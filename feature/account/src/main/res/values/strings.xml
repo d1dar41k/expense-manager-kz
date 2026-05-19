@@ -1,48 +1,48 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="account_create_success">Account created/updated successfully</string>
-    <string name="account_name_error">Name shouldn\'t be null</string>
-    <string name="account_delete_error_message">Unable to delete this account</string>
-    <string name="account_name">Account Name</string>
-    <string name="accounts">Accounts</string>
-    <string name="available_balance">Available balance</string>
-    <string name="credit_limit">Credit Limit</string>
-    <string name="credit_limit_error">Credit Limit shouldn\'t be empty</string>
-    <string name="current_balance">Current Balance</string>
-    <string name="current_balance_error">Current balance shouldn\'t be empty</string>
-    <string name="current_balance_value_error">Current balance shouldn\'t be invalid number</string>
-    <string name="no_account_available">No accounts available\nTap + button to create your first account</string>
-    <string name="no_account_available_short">No accounts available</string>
-    <string name="account_create_error">Please enter valid values</string>
-    <string name="bank_account">Bank account</string>
-    <string name="credit">Credit</string>
-    <string name="select_account">Select Account</string>
-    <string name="account_selection_message">Should select at least one account to proceed</string>
-    <string name="clear_all">Clear All</string>
-    <string name="select">Select</string>
-    <string name="account_delete_success_message">Account deleted successfully</string>
-    <string name="add_new">Add New</string>
-    <string name="accounts_re_order">Accounts Re-Order</string>
-    <string name="available_limit">Available limit %s</string>
-    <string name="drag_to_reorder_hint">Hold and drag to reorder accounts</string>
-    <string name="save">Save</string>
-    <string name="apply">Apply</string>
+    <string name="account_create_success">Шот сәтті құрылды/жаңартылды</string>
+    <string name="account_name_error">Атау бос болмауы керек</string>
+    <string name="account_delete_error_message">Бұл шотты жою мүмкін емес</string>
+    <string name="account_name">Шот атауы</string>
+    <string name="accounts">Шоттар</string>
+    <string name="available_balance">Қолжетімді баланс</string>
+    <string name="credit_limit">Несие лимиті</string>
+    <string name="credit_limit_error">Несие лимиті бос болмауы керек</string>
+    <string name="current_balance">Ағымдағы баланс</string>
+    <string name="current_balance_error">Ағымдағы баланс бос болмауы керек</string>
+    <string name="current_balance_value_error">Ағымдағы баланс жарамсыз сан болмауы керек</string>
+    <string name="no_account_available">Шоттар жоқ\nАлғашқы шотыңызды құру үшін + батырмасын басыңыз</string>
+    <string name="no_account_available_short">Шоттар жоқ</string>
+    <string name="account_create_error">Жарамды мәндерді енгізіңіз</string>
+    <string name="bank_account">Банктік шот</string>
+    <string name="credit">Несие</string>
+    <string name="select_account">Шотты таңдау</string>
+    <string name="account_selection_message">Жалғастыру үшін кемінде бір шотты таңдау керек</string>
+    <string name="clear_all">Барлығын тазарту</string>
+    <string name="select">Таңдау</string>
+    <string name="account_delete_success_message">Шот сәтті жойылды</string>
+    <string name="add_new">Жаңасын қосу</string>
+    <string name="accounts_re_order">Шоттарды қайта реттеу</string>
+    <string name="available_limit">Қолжетімді лимит %s</string>
+    <string name="drag_to_reorder_hint">Шоттарды қайта реттеу үшін басып ұстап сүйреңіз</string>
+    <string name="save">Сақтау</string>
+    <string name="apply">Қолдану</string>
 
     <plurals name="items_selected">
-        <item quantity="one">%d selected</item>
-        <item quantity="other">%d selected</item>
+        <item quantity="one">%d таңдалды</item>
+        <item quantity="other">%d таңдалды</item>
     </plurals>
     <plurals name="account_count">
-        <item quantity="one">%d account</item>
-        <item quantity="other">%d accounts</item>
+        <item quantity="one">%d шот</item>
+        <item quantity="other">%d шот</item>
     </plurals>
-    <string name="add_account">Add Account</string>
+    <string name="add_account">Шот қосу</string>
 
-    <string name="details">Details</string>
-    <string name="delete">Delete</string>
-    <string name="appearance">Appearance</string>
-    <string name="edit_account">Edit Account</string>
-    <string name="create_account">Create Account</string>
-    <string name="account_type">Account Type</string>
-    <string name="balance">Balance</string>
+    <string name="details">Мәліметтер</string>
+    <string name="delete">Жою</string>
+    <string name="appearance">Сыртқы түрі</string>
+    <string name="edit_account">Шотты өңдеу</string>
+    <string name="create_account">Шот құру</string>
+    <string name="account_type">Шот түрі</string>
+    <string name="balance">Баланс</string>
 </resources>
