@@ -180,27 +180,32 @@ private fun ScaffoldContent(
 
                 Spacer(modifier = Modifier.height(12.dp))
 
+                val privacyLinkText = stringResource(id = R.string.privacy_policy_link)
+                val privacyText = stringResource(id = R.string.privacy_text, privacyLinkText)
+                val linkStart = privacyText.indexOf(privacyLinkText)
+                val linkStyle = TextLinkStyles(
+                    style = SpanStyle(
+                        color = MaterialTheme.colorScheme.primary,
+                        fontWeight = FontWeight.Medium,
+                    ),
+                )
                 Text(
                     modifier = Modifier.padding(bottom = 24.dp),
                     text = buildAnnotatedString {
-                        val text = stringResource(id = R.string.privacy_text)
-                        append(text)
-                        addLink(
-                            url = LinkAnnotation.Url(
-                                url = "",
-                                linkInteractionListener = {
-                                    shareRepository?.openPrivacy()
-                                },
-                                styles = TextLinkStyles(
-                                    style = SpanStyle(
-                                        color = MaterialTheme.colorScheme.primary,
-                                        fontWeight = FontWeight.Medium,
-                                    ),
+                        append(privacyText)
+                        if (linkStart >= 0 && privacyLinkText.isNotEmpty()) {
+                            addLink(
+                                url = LinkAnnotation.Url(
+                                    url = "",
+                                    linkInteractionListener = {
+                                        shareRepository?.openPrivacy()
+                                    },
+                                    styles = linkStyle,
                                 ),
-                            ),
-                            start = text.indexOf("privacy policy"),
-                            end = text.length - 1,
-                        )
+                                start = linkStart,
+                                end = linkStart + privacyLinkText.length,
+                            )
+                        }
                     },
                     style = MaterialTheme.typography.bodySmall,
                     textAlign = TextAlign.Center,

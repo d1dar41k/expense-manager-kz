@@ -2,7 +2,8 @@
 <resources>
     <string name="welcome_message_title">Шығындарыңызды бақылаңыз</string>
     <string name="welcome_message_description">Хабардар болыңыз және шығындарыңыздың жазбасын жүргізіңіз</string>
-    <string name="privacy_text">Барлық деректеріңіз құрылғыңызда сақталады және сыртқы сақтық көшірме жасау мүмкіндігі бар. Жалғастыру арқылы сіз құпиялылық саясатымен келісесіз.</string>
+    <string name="privacy_policy_link">құпиялылық саясатымен</string>
+    <string name="privacy_text">Барлық деректеріңіз құрылғыңызда сақталады және сыртқы сақтық көшірме жасау мүмкіндігі бар. Жалғастыру арқылы сіз %1$s келісесіз.</string>
     <string name="currency">Валюта</string>
     <string name="select_main_currency">Негізгі валютаны таңдау</string>
     <string name="add_new">Жаңасын қосу</string>
